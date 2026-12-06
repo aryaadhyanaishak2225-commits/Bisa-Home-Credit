@@ -1,0 +1,9 @@
+{
+  "name": "Data Bisa",
+  "short_name": "Data Bisa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fd",
+  "theme_color": "#6257e8",
+  "icons": []
+}
